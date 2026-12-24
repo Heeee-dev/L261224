@@ -51,7 +51,7 @@ FCharactorInfo MonsterInfo{ 8,8,'M', 30, 100 };
 
 //∏ÛΩ∫≈Õ
 
-int MonsterExcuteMoveTick = 10;
+int MonsterExcuteMoveTick = 20;
 int MonsterTickCount = 1;
 
 void Input();
