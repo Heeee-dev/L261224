@@ -40,28 +40,28 @@ int main()
 
 
 		//Tick
-		if (Key == 'w')
+		if (Key == 'w' || Key == 'W')
 		{
 			if (PlayerY > 1)
 			{
 				PlayerY -= 1;
 			}
 		}
-		else if (Key == 'a')
+		else if (Key == 'a' || Key == 'A')
 		{
 			if (PlayerX > 1)
 			{
 				PlayerX -= 1;
 			}
 		}
-		else if (Key == 's')
+		else if (Key == 's' || Key == 'S')
 		{
 			if (PlayerY < 8)
 			{
 				PlayerY += 1;
 			}
 		}
-		else if (Key == 'd')
+		else if (Key == 'd' || Key == 'D')
 		{
 			if (PlayerX < 8)
 			{
